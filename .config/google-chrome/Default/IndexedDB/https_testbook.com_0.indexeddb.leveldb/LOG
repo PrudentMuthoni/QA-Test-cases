@@ -1,0 +1,6 @@
+2026/02/24-07:16:03.809 8c6 Creating DB /home/Student/.config/google-chrome/Default/IndexedDB/https_testbook.com_0.indexeddb.leveldb since it was missing.
+2026/02/24-07:16:03.813 8c6 Reusing MANIFEST /home/Student/.config/google-chrome/Default/IndexedDB/https_testbook.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/24-07:17:36.762 8c6 Level-0 table #5: started
+2026/02/24-07:17:36.764 8c6 Level-0 table #5: 51672 bytes OK
+2026/02/24-07:17:36.765 8c6 Delete type=0 #3
+2026/02/24-07:17:36.765 8c6 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

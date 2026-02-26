@@ -1,0 +1,11 @@
+2026/02/23-07:27:08.926 2c93 Creating DB /home/Student/.config/Slack/Local Storage/leveldb since it was missing.
+2026/02/23-07:27:08.928 2c93 Reusing MANIFEST /home/Student/.config/Slack/Local Storage/leveldb/MANIFEST-000001
+2026/02/23-07:30:02.945 2cb1 Level-0 table #5: started
+2026/02/23-07:30:02.949 2cb1 Level-0 table #5: 73627 bytes OK
+2026/02/23-07:30:02.950 2cb1 Delete type=0 #3
+2026/02/23-12:52:24.850 2cb0 Level-0 table #7: started
+2026/02/23-12:52:24.853 2cb0 Level-0 table #7: 17348 bytes OK
+2026/02/23-12:52:24.855 2cb0 Delete type=0 #4
+2026/02/23-13:20:24.849 2cb0 Level-0 table #9: started
+2026/02/23-13:20:24.852 2cb0 Level-0 table #9: 8226 bytes OK
+2026/02/23-13:20:24.853 2cb0 Delete type=0 #6

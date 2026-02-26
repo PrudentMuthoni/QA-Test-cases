@@ -1,0 +1,85 @@
+2026-02-26 06:44:15.402 [info] [main] Log level: Info
+2026-02-26 06:44:15.402 [info] [main] Validating found git in: "git"
+2026-02-26 06:44:15.402 [info] [main] Using git "2.34.1" from "git"
+2026-02-26 06:44:15.402 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-26 06:44:15.402 [info] > git rev-parse --show-toplevel [3ms]
+2026-02-26 06:44:15.402 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [6ms]
+2026-02-26 06:44:15.402 [info] [Model][openRepository] Opened repository (path): /home/Student
+2026-02-26 06:44:15.402 [info] [Model][openRepository] Opened repository (real path): /home/Student
+2026-02-26 06:44:15.402 [info] [Model][openRepository] Opened repository (kind): repository
+2026-02-26 06:44:15.402 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-02-26 06:44:15.402 [info] > git config --get commit.template [34ms]
+2026-02-26 06:44:15.402 [info] [Git][getRemotes] No remotes found in the git config file
+2026-02-26 06:44:15.403 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-02-26 06:44:15.450 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [35ms]
+2026-02-26 06:44:15.778 [info] > git status -z -uall [369ms] (cancelled)
+2026-02-26 06:44:15.778 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2026-02-26 06:44:15.799 [info] > git config --get --local branch.master.vscode-merge-base [17ms]
+2026-02-26 06:44:15.799 [warning] [Git][config] git config failed: Failed to execute git
+2026-02-26 06:44:15.803 [info] > git config --get commit.template [26ms]
+2026-02-26 06:44:15.805 [info] > git check-ignore -v -z --stdin [10ms]
+2026-02-26 06:44:15.810 [info] [Git][getRemotes] No remotes found in the git config file
+2026-02-26 06:44:15.816 [info] > git reflog master --grep-reflog=branch: Created from *. [13ms]
+2026-02-26 06:44:15.819 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-02-26 06:44:16.473 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [643ms]
+2026-02-26 06:44:16.495 [info] > git check-ignore -v -z --stdin [17ms]
+2026-02-26 06:44:16.496 [info] > git show --textconv :index.htm [12ms]
+2026-02-26 06:44:16.496 [info] > git ls-files --stage -- index.htm [6ms]
+2026-02-26 06:44:16.507 [info] > git hash-object -t tree /dev/null [6ms]
+2026-02-26 06:44:16.507 [warning] [GitFileSystemProvider][stat] File not found - git:/home/Student/index.htm.git?%7B%22path%22%3A%22%2Fhome%2FStudent%2Findex.htm%22%2C%22ref%22%3A%22%22%7D
+2026-02-26 06:44:16.508 [info] > git hash-object -t tree /dev/null [2ms]
+2026-02-26 06:44:16.508 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/Student/index.htm.git?%7B%22path%22%3A%22%2Fhome%2FStudent%2Findex.htm%22%2C%22ref%22%3A%22%22%7D
+2026-02-26 06:44:16.567 [info] > git status -z -uall [743ms] (cancelled)
+2026-02-26 06:44:16.598 [info] > git blame --root --incremental a851e2f042d40e5f25273638ed5be39f1741ac05 -- index.htm [2ms]
+2026-02-26 06:44:16.598 [info] fatal: no such path index.htm in a851e2f042d40e5f25273638ed5be39f1741ac05
+2026-02-26 06:44:17.325 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:44:17.555 [info] > git check-ignore -v -z --stdin [27ms]
+2026-02-26 06:44:29.769 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:44:34.024 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:44:34.261 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:44:35.103 [info] > git check-ignore -v -z --stdin [5ms]
+2026-02-26 06:44:35.661 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:45:11.921 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:45:11.934 [info] > git show --textconv :Python learning [6ms]
+2026-02-26 06:45:11.935 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/Student/Python%20learning.git?%7B%22path%22%3A%22%2Fhome%2FStudent%2FPython%20learning%22%2C%22ref%22%3A%22%22%7D
+2026-02-26 06:45:11.935 [info] > git ls-files --stage -- Python learning [1ms]
+2026-02-26 06:45:11.936 [warning] [GitFileSystemProvider][stat] File not found - git:/home/Student/Python%20learning.git?%7B%22path%22%3A%22%2Fhome%2FStudent%2FPython%20learning%22%2C%22ref%22%3A%22%22%7D
+2026-02-26 06:45:12.247 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:49:47.884 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:49:47.891 [info] > git blame --root --incremental a851e2f042d40e5f25273638ed5be39f1741ac05 -- Python learning [2ms]
+2026-02-26 06:49:47.891 [info] fatal: no such path Python learning in a851e2f042d40e5f25273638ed5be39f1741ac05
+2026-02-26 06:49:48.276 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:49:48.537 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:49:48.813 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:49:49.144 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:49:52.835 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:49:55.730 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:49:58.240 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:49:58.565 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:49:59.457 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:01.660 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:02.264 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:04.760 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:05.468 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:06.076 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:06.362 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:50:06.675 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:07.010 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:50:07.505 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:07.720 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:08.090 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:10.600 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:50:12.864 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:16.108 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:50:20.663 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:52:54.369 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:52:54.383 [info] > git show --textconv :Python learning [6ms]
+2026-02-26 06:52:54.383 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/Student/Python%20learning.git?%7B%22path%22%3A%22%2Fhome%2FStudent%2FPython%20learning%22%2C%22ref%22%3A%22%22%7D
+2026-02-26 06:52:54.384 [info] > git ls-files --stage -- Python learning [2ms]
+2026-02-26 06:52:54.384 [warning] [GitFileSystemProvider][stat] File not found - git:/home/Student/Python%20learning.git?%7B%22path%22%3A%22%2Fhome%2FStudent%2FPython%20learning%22%2C%22ref%22%3A%22%22%7D
+2026-02-26 06:53:04.728 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:53:12.879 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [15ms]
+2026-02-26 06:53:14.030 [info] > git check-ignore -v -z --stdin [2ms]
+2026-02-26 06:53:14.807 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [2ms]
+2026-02-26 06:53:18.326 [info] > git check-ignore -v -z --stdin [1ms]
+2026-02-26 06:53:41.867 [info] > git check-ignore -v -z --stdin [0ms]

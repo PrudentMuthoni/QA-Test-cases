@@ -1,0 +1,7 @@
+2026/02/23-08:07:52.299 3c21 Reusing MANIFEST /home/Student/.config/google-chrome/Default/IndexedDB/https_calendar.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/23-08:07:52.299 3c21 Recovering log #3
+2026/02/23-08:07:52.299 3c21 Reusing old log /home/Student/.config/google-chrome/Default/IndexedDB/https_calendar.google.com_0.indexeddb.leveldb/000003.log 
+2026/02/23-13:38:11.538 3c24 Level-0 table #5: started
+2026/02/23-13:38:11.539 3c24 Level-0 table #5: 2333 bytes OK
+2026/02/23-13:38:11.540 3c24 Delete type=0 #3
+2026/02/23-13:38:11.540 3c24 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

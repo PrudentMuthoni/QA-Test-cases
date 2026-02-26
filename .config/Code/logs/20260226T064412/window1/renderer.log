@@ -1,0 +1,17 @@
+2026-02-26 06:44:14.027 [info] Started local extension host with pid 3368.
+2026-02-26 06:44:15.416 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-26 06:44:15.520 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-26 06:44:16.843 [info] [perf] Render performance baseline is 138ms
+2026-02-26 06:51:15.004 [error] Cancelled: Canceled: Canceled
+    at eit.O (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1369:36527)
+    at async eit.N (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1369:35251)
+    at async eit.C (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1369:24899)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1369:24264
+    at async Promise.all (index 0)
+    at async eit.B (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1369:24218)
+    at async eit.getExtensions (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1369:22881)
+    at async Ivt.getExtensions (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2777:15150)
+    at async Vcn.Rc (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2773:16872)
+    at async Vcn.$c (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2773:19516)
+    at async Vcn.Mc (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2773:13129)
+    at async vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2773:4473

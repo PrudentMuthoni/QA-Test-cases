@@ -1,0 +1,6 @@
+2026-02-26 06:51:28.549 [info] Getting Manifest... supsugam.react-native-text-watcher
+2026-02-26 06:51:28.785 [info] Installing extension: supsugam.react-native-text-watcher {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/Student/.vscode/extensions/extensions.json","path":"/home/Student/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.109.0","date":"2026-02-04T02:01:38.288Z"}}
+2026-02-26 06:51:32.182 [info] Extension signature verification result for supsugam.react-native-text-watcher: Success. Internal Code: 0. Executed: true. Duration: 642ms.
+2026-02-26 06:51:32.295 [info] Extracted extension to file:///home/Student/.vscode/extensions/supsugam.react-native-text-watcher-1.0.3: supsugam.react-native-text-watcher
+2026-02-26 06:51:32.304 [info] Renamed to /home/Student/.vscode/extensions/supsugam.react-native-text-watcher-1.0.3
+2026-02-26 06:51:32.314 [info] Extension installed successfully: supsugam.react-native-text-watcher vscode-userdata:/home/Student/.vscode/extensions/extensions.json

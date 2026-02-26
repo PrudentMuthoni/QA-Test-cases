@@ -1,0 +1,84 @@
+2026/02/24-09:08:44.119 3e80 Reusing MANIFEST /home/Student/.config/Slack/Local Storage/leveldb/MANIFEST-000001
+2026/02/24-09:08:44.120 3e80 Recovering log #8
+2026/02/24-09:08:44.120 3e80 Reusing old log /home/Student/.config/Slack/Local Storage/leveldb/000008.log 
+2026/02/24-09:09:44.125 3e7f Level-0 table #12: started
+2026/02/24-09:09:44.128 3e7f Level-0 table #12: 81502 bytes OK
+2026/02/24-09:09:44.130 3e7f Delete type=0 #8
+2026/02/24-09:37:44.725 3e7f Level-0 table #14: started
+2026/02/24-09:37:44.727 3e7f Level-0 table #14: 10847 bytes OK
+2026/02/24-09:37:44.728 3e7f Delete type=0 #11
+2026/02/24-10:58:44.724 3e7f Level-0 table #16: started
+2026/02/24-10:58:44.727 3e7f Level-0 table #16: 7801 bytes OK
+2026/02/24-10:58:44.728 3e7f Delete type=0 #13
+2026/02/24-10:58:44.728 3e7f Compacting 4@0 + 1@1 files
+2026/02/24-10:58:44.731 3e7f Generated table #17@0: 112 keys, 83691 bytes
+2026/02/24-10:58:44.731 3e7f Compacted 4@0 + 1@1 files => 83691 bytes
+2026/02/24-10:58:44.732 3e7f compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/24-10:58:44.732 3e7f Delete type=2 #14
+2026/02/24-10:58:44.732 3e7f Delete type=2 #7
+2026/02/24-10:58:44.732 3e7f Delete type=2 #9
+2026/02/24-10:58:44.732 3e7f Delete type=2 #16
+2026/02/24-10:58:44.732 3e7f Delete type=2 #12
+2026/02/24-14:13:11.813 3e7f Level-0 table #19: started
+2026/02/24-14:13:11.816 3e7f Level-0 table #19: 9243 bytes OK
+2026/02/24-14:13:11.817 3e7f Delete type=0 #15
+2026/02/24-15:29:11.813 3e7f Level-0 table #21: started
+2026/02/24-15:29:11.816 3e7f Level-0 table #21: 7937 bytes OK
+2026/02/24-15:29:11.817 3e7f Delete type=0 #18
+2026/02/24-19:15:31.452 3e7f Level-0 table #23: started
+2026/02/24-19:15:31.455 3e7f Level-0 table #23: 9481 bytes OK
+2026/02/24-19:15:31.457 3e7f Delete type=0 #20
+2026/02/24-19:27:31.452 3e7f Level-0 table #25: started
+2026/02/24-19:27:31.455 3e7f Level-0 table #25: 12147 bytes OK
+2026/02/24-19:27:31.456 3e7f Delete type=0 #22
+2026/02/24-19:27:31.456 3e7f Compacting 4@0 + 1@1 files
+2026/02/24-19:27:31.458 3e7f Generated table #26@0: 112 keys, 85245 bytes
+2026/02/24-19:27:31.458 3e7f Compacted 4@0 + 1@1 files => 85245 bytes
+2026/02/24-19:27:31.459 3e7f compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/24-19:27:31.459 3e7f Delete type=2 #23
+2026/02/24-19:27:31.459 3e7f Delete type=2 #19
+2026/02/24-19:27:31.459 3e7f Delete type=2 #17
+2026/02/24-19:27:31.459 3e7f Delete type=2 #25
+2026/02/24-19:27:31.459 3e7f Delete type=2 #21
+2026/02/24-19:28:31.451 3e7f Level-0 table #28: started
+2026/02/24-19:28:31.455 3e7f Level-0 table #28: 8038 bytes OK
+2026/02/24-19:28:31.455 3e7f Delete type=0 #24
+2026/02/25-06:57:32.831 3e7f Level-0 table #30: started
+2026/02/25-06:57:32.841 3e7f Level-0 table #30: 9934 bytes OK
+2026/02/25-06:57:32.844 3e7f Delete type=0 #27
+2026/02/25-08:22:29.552 3e7f Level-0 table #32: started
+2026/02/25-08:22:29.562 3e7f Level-0 table #32: 10165 bytes OK
+2026/02/25-08:22:29.565 3e7f Delete type=0 #29
+2026/02/25-08:29:29.552 3e7f Level-0 table #34: started
+2026/02/25-08:29:29.556 3e7f Level-0 table #34: 9711 bytes OK
+2026/02/25-08:29:29.557 3e7f Delete type=0 #31
+2026/02/25-08:29:29.557 3e7f Compacting 4@0 + 1@1 files
+2026/02/25-08:29:29.559 3e7f Generated table #35@0: 112 keys, 86484 bytes
+2026/02/25-08:29:29.559 3e7f Compacted 4@0 + 1@1 files => 86484 bytes
+2026/02/25-08:29:29.559 3e7f compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/25-08:29:29.560 3e7f Delete type=2 #30
+2026/02/25-08:29:29.560 3e7f Delete type=2 #34
+2026/02/25-08:29:29.560 3e7f Delete type=2 #28
+2026/02/25-08:29:29.560 3e7f Delete type=2 #32
+2026/02/25-08:29:29.560 3e7f Delete type=2 #26
+2026/02/25-08:30:29.549 3e7f Level-0 table #37: started
+2026/02/25-08:30:29.553 3e7f Level-0 table #37: 9465 bytes OK
+2026/02/25-08:30:29.554 3e7f Delete type=0 #33
+2026/02/25-10:48:29.553 3e7f Level-0 table #39: started
+2026/02/25-10:48:29.557 3e7f Level-0 table #39: 13407 bytes OK
+2026/02/25-10:48:29.558 3e7f Delete type=0 #36
+2026/02/25-13:41:36.877 3e7f Level-0 table #41: started
+2026/02/25-13:41:36.882 3e7f Level-0 table #41: 12692 bytes OK
+2026/02/25-13:41:36.883 3e7f Delete type=0 #38
+2026/02/25-16:59:11.499 3e7f Level-0 table #43: started
+2026/02/25-16:59:11.502 3e7f Level-0 table #43: 13453 bytes OK
+2026/02/25-16:59:11.504 3e7f Delete type=0 #40
+2026/02/25-16:59:11.504 3e7f Compacting 4@0 + 1@1 files
+2026/02/25-16:59:11.506 3e7f Generated table #44@0: 112 keys, 87587 bytes
+2026/02/25-16:59:11.506 3e7f Compacted 4@0 + 1@1 files => 87587 bytes
+2026/02/25-16:59:11.507 3e7f compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/02/25-16:59:11.507 3e7f Delete type=2 #41
+2026/02/25-16:59:11.507 3e7f Delete type=2 #43
+2026/02/25-16:59:11.507 3e7f Delete type=2 #39
+2026/02/25-16:59:11.507 3e7f Delete type=2 #37
+2026/02/25-16:59:11.507 3e7f Delete type=2 #35

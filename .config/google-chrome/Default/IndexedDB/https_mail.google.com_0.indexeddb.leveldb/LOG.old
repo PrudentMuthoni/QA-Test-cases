@@ -1,0 +1,12 @@
+2026/02/24-09:15:58.098 3fa1 Reusing MANIFEST /home/Student/.config/google-chrome/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/24-09:15:58.099 3fa1 Recovering log #21
+2026/02/24-09:15:58.102 3fa1 Reusing old log /home/Student/.config/google-chrome/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/000021.log 
+2026/02/24-09:15:59.900 3fa4 Compacting 1@1 + 1@2 files
+2026/02/24-09:15:59.916 3fa4 Generated table #24@1: 222 keys, 1138180 bytes
+2026/02/24-09:15:59.916 3fa4 Compacted 1@1 + 1@2 files => 1138180 bytes
+2026/02/24-09:15:59.916 3fa4 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/02/24-09:15:59.917 3fa4 Delete type=2 #22
+2026/02/24-09:15:59.917 3fa4 Delete type=2 #20
+2026/02/24-09:16:12.980 3fa1 Level-0 table #26: started
+2026/02/24-09:16:13.000 3fa1 Level-0 table #26: 3211371 bytes OK
+2026/02/24-09:16:13.001 3fa1 Delete type=0 #21

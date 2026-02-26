@@ -1,0 +1,11 @@
+2026-02-25 10:56:51.130 [info] Started local extension host with pid 36948.
+2026-02-25 10:56:51.184 [info] Started initializing default profile extensions in extensions installation folder. file:///home/Student/.vscode/extensions
+2026-02-25 10:56:51.322 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/Student/.vscode/extensions
+2026-02-25 10:56:51.576 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-25 10:56:51.994 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-25 10:56:54.243 [info] [perf] Render performance baseline is 133ms
+2026-02-25 12:49:40.911 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: extensions.requestTimeout, github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList, terminal.integrated.developer.devMode, terminal.integrated.developer.ptyHost.latency, terminal.integrated.developer.ptyHost.startupDelay, terminal.integrated.enableKittyKeyboardProtocol, terminal.integrated.enableWin32InputMode, chat.statusWidget.sku
+2026-02-25 13:25:19.544 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2026-02-25 13:28:59.840 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2026-02-25 13:29:15.499 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2026-02-25 14:00:52.411 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop

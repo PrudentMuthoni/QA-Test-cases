@@ -1,0 +1,12 @@
+2026/02/25-08:21:36.128 3fa1 Reusing MANIFEST /home/Student/.config/google-chrome/Default/IndexedDB/https_www.codecademy.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/25-08:21:36.128 3fa1 Recovering log #7
+2026/02/25-08:21:36.151 3fa1 Reusing old log /home/Student/.config/google-chrome/Default/IndexedDB/https_www.codecademy.com_0.indexeddb.leveldb/000007.log 
+2026/02/25-08:54:37.047 3fa1 Level-0 table #12: started
+2026/02/25-08:54:37.063 3fa1 Level-0 table #12: 1190527 bytes OK
+2026/02/25-08:54:37.065 3fa1 Delete type=0 #7
+2026/02/25-08:57:37.045 3fa4 Compacting 1@1 + 1@2 files
+2026/02/25-08:57:37.059 3fa4 Generated table #13@1: 4266 keys, 314433 bytes
+2026/02/25-08:57:37.059 3fa4 Compacted 1@1 + 1@2 files => 314433 bytes
+2026/02/25-08:57:37.059 3fa4 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/02/25-08:57:37.060 3fa4 Delete type=2 #9
+2026/02/25-08:57:37.060 3fa4 Delete type=2 #12

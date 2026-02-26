@@ -1,0 +1,13 @@
+{
+  "base_url": "/",
+  "hostname": "localhost",
+  "password": false,
+  "pid": 38438,
+  "port": 8888,
+  "root_dir": "/home/Student",
+  "secure": false,
+  "sock": "",
+  "token": "ddff9b86d5fa2a3810298337009134d17b637cd45e2735b2",
+  "url": "http://localhost:8888/",
+  "version": "2.17.0"
+}

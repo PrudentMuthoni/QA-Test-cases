@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.Nautilus.desktop" score="16" last-seen="1771936923"/>
+    <application id="org.gnome.FileRoller.desktop" score="6" last-seen="1772008065"/>
+    <application id="firefox_firefox.desktop" score="27" last-seen="1771821271"/>
+    <application id="org.gnome.Terminal.desktop" score="2699" last-seen="1772008357"/>
+    <application id="org.gnome.gedit.desktop" score="882" last-seen="1772006201"/>
+    <application id="org.gnome.Calculator.desktop" score="22" last-seen="1772017486"/>
+    <application id="yelp.desktop" score="18" last-seen="1771917127"/>
+    <application id="gnome-control-center.desktop" score="440" last-seen="1772029109"/>
+    <application id="google-chrome.desktop" score="23310" last-seen="1772077453"/>
+    <application id="slack.desktop" score="580" last-seen="1772027899"/>
+    <application id="code.desktop" score="678" last-seen="1772077452"/>
+    <application id="org.gnome.Mahjongg.desktop" score="18" last-seen="1772005591"/>
+  </context>
+</application-state>

@@ -1,0 +1,37 @@
+{
+   "checksum": "1e54fbb25d92a354f7aeaf576726429e",
+   "roots": {
+      "bookmark_bar": {
+         "children": [  ],
+         "date_added": "13416226806347439",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13416226806347439",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13416226806347439",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CuABCr8BCIiBAhK4ASAAkgGjAQqgAQoOY2hyb21lX3N5bmNfYm0SBTUxIWJtGhIJ5R9OgWZLBgAR5R9OgWZLBgAiNAmX/TOBZksGABADGWjAa5pOAxjXIAEqHDUxIWJtL2ZkOjkxNjM3MjM1NTk0Njg4OTMxNjEiNAmX/TOBZksGABADGWjAa5pOAxjXIAEqHDUxIWJtL2ZkOjkxNjM3MjM1NTk0Njg4OTMxNjEpZK1PgWZLBgDqAQwIkKDrzAYQoIOOswESACoYc0kyUjZCYUNHU3J2alBLVTJIMmRPdz09SAMSwwEIAhK+AQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRJmWjpBRHF0QVp6R1NCSnBzZlRCYTM0QklWNjhnUnkzVi92Z0ZyWlVUTXh2WDlnRzY4azVGcXBSNjR4RkZaU3JhdmI1NERhUG5TWGNibks4YXZTOENEZ1dRSi95aWUxMlJiTUhJZz09GAAgACgAMMiz8N/YzpIDOABAAEocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PVoAZQAAAAASqwEIARKmAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRJOWjpBRHF0QVp5SmVUNllZVE1JM29QUCs0VGhQMW5TZWxNRVVsN25HaW9GOU9VdGMyMTZwVFFkdFFzVDF4UXJ5bWxhMTBweTlOMmM0RkFvGAAgACgAMMiz8N/YzpIDOABAAEocYVJDV0xnaEY5YjVJbnFLSUR2dUovanZRa0ZjPVoAZQAAAAASwwEIAxK+AQocbmpnRHU4OGVDcnZYcDg2cEQ3ZkhHY3FGcDg4PRJmWjpBRHF0QVp6MzVOUXhXdG9FaU5xOFJJcnhGTGJwaDVKVlFadHIzVGxTMmpISnRRUWExRXIvUWJjaktYUlNXc1ZrejVDajU1NnFaZ2hpeFlNUkUvQnhIcG93S2ZqZjI0b2dYdz09GAAgACgAMMiz8N/YzpIDOABAAEoceXpOQjAxY241NEE3Y1JVMHVUKy9QZ21UdFVvPVoAZQAAAAAwATgA",
+   "version": 1
+}

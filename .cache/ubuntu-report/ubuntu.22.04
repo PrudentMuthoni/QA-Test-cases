@@ -1,0 +1,65 @@
+{
+  "Version": "22.04",
+  "OEM": {
+    "Vendor": "LENOVO",
+    "Product": "21MV",
+    "Family": "ThinkBook 14 G7 ARP"
+  },
+  "BIOS": {
+    "Vendor": "LENOVO",
+    "Version": "P6CN27WW"
+  },
+  "Arch": "amd64",
+  "HwCap": "x86-64-v3",
+  "GPU": [
+    {
+      "Vendor": "1002",
+      "Model": "1681"
+    }
+  ],
+  "RAM": 13.3,
+  "Partitions": [
+    224.5,
+    0.2
+  ],
+  "Screens": [
+    {
+      "Size": "300mmx190mm",
+      "Resolution": "1920x1200",
+      "Frequency": "59.88"
+    }
+  ],
+  "Autologin": false,
+  "LivePatch": false,
+  "Session": {
+    "DE": "ubuntu:GNOME",
+    "Name": "ubuntu",
+    "Type": "wayland"
+  },
+  "Language": "en_US",
+  "Timezone": "Africa/Nairobi",
+  "Install": {
+    "Media": "Ubuntu 22.04.5 2026.02.13 LTS \"Custom Jammy Jellyfish\" (20260213)",
+    "Type": "GTK",
+    "OEM": false,
+    "PartitionMethod": "resize_use_free",
+    "DownloadUpdates": false,
+    "Language": "en",
+    "Minimal": false,
+    "RestrictedAddons": true,
+    "Stages": {
+      "0": "language",
+      "3": "console_setup",
+      "9": "console_setup",
+      "10": "wireless",
+      "25": "prepare",
+      "38": "partman",
+      "43": "partman",
+      "45": "start_install",
+      "57": "timezone",
+      "63": "usersetup",
+      "79": "user_done",
+      "384": "done"
+    }
+  }
+}

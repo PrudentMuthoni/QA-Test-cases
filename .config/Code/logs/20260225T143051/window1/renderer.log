@@ -1,0 +1,30 @@
+2026-02-25 14:30:52.639 [info] Started local extension host with pid 45832.
+2026-02-25 14:30:53.692 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-25 14:30:53.750 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-25 14:30:55.585 [info] [perf] Render performance baseline is 137ms
+2026-02-25 14:31:05.805 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2026-02-25 14:33:44.157 [error] Cannot read properties of undefined (reading 'start'): TypeError: Cannot read properties of undefined (reading 'start')
+	at t.DefaultCompletionItemProvider.provideCompletionItemsInternal (/usr/share/code/resources/app/extensions/emmet/dist/node/emmetNodeMain.js:1:232688)
+	at t.DefaultCompletionItemProvider.provideCompletionItems (/usr/share/code/resources/app/extensions/emmet/dist/node/emmetNodeMain.js:1:231003)
+	at nL.provideCompletionItems (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:144:160365)
+	at file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:144:183558
+	at ai.G (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:144:174662)
+	at ai.$provideCompletionItems (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:144:183546)
+	at kE.S (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:125501)
+	at kE.Q (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:125281)
+	at kE.M (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:124332)
+	at kE.L (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:123475)
+	at Xd.value (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:122272)
+	at I.C (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2328)
+	at I.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2546)
+	at Go.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:9471)
+	at Xd.value (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:9336)
+	at I.C (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2328)
+	at I.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2546)
+	at Go.fire (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:9471)
+	at MessagePortMain.<anonymous> (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:7570)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-02-25 14:36:51.081 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2026-02-25 14:38:34.054 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2026-02-25 14:48:02.662 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
